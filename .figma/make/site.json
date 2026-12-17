@@ -1,0 +1,12 @@
+{
+  "title": "CourseWise · AUI Course Planning",
+  "description": "Helps Al Akhawayn University students explore courses, build conflict-free schedules, manage enrollment, track degree progress, and get personalized academic guidance.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "language": "en"
+}
